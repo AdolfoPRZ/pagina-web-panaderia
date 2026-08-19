@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panaderia Dalia</title>
+    <!-- Fuentes e íconos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!--HEADER · LOGO + MENÚ-->
+<header class="header">
+    <div class="container header-grid">
+        <!-- LOGO (izquierda) -->
+        <div class="logo">
+            <img src="images/logo.png" alt="El Horno - Panadería" />
+            <span>Panaderia Dalia</span>
+        </div>
+
+        <!-- MENÚ (derecha) -->
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="conocenos.html">Conócenos</a></li>
+                <li><a href="conocenos.html#opiniones">Opiniones</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hamburguesa (mobile) -->
+        <button class="hamburger" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ==========================================
+     BANNER · OFERTAS / NOTIFICACIONES
+     ========================================== -->
+<section class="banner-ofertas">
+    <div class="container">
+        <div class="banner-content">
+            <span class="banner-etiqueta">🔥 OFERTA DEL DÍA</span>
+            <h2>Pan recién horneado <br /> <span>2x1 en conchas</span></h2>
+            <p>Válido hoy hasta las 9:00 PM · No aplica con otras promociones</p>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     GALERÍA DINÁMICA (una fila horizontal)
+     ========================================== -->
+<section class="galeria-dinamica">
+    <div class="container">
+        <h2 class="section-title">Lo que horneamos hoy</h2>
+        <div class="galeria-scroll">
+            <div class="galeria-track" id="galeriaTrack">
+                <!-- Las imágenes se inyectan con JavaScript -->
+            </div>
+        </div>
+        <div class="galeria-controles">
+            <button id="btnPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+            <button id="btnNext" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     DESTACADOS (muestra rápida)
+     ========================================== -->
+<section class="destacados">
+    <div class="container">
+        <h2 class="section-title">Nuestros favoritos</h2>
+        <div class="destacados-grid" id="destacadosContainer">
+            <!-- Se inyecta con JavaScript -->
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     FOOTER
+     ========================================== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Columna 1: Marca -->
+            <div class="footer-marca">
+                <img src="images/logo.png" alt="El Horno" />
+                <p>Pan artesanal con tradición y amor, hecho con los mejores ingredientes.</p>
+            </div>
+
+            <!-- Columna 2: Enlaces -->
+            <div class="footer-enlaces">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="conocenos.html">Conócenos</a></li>
+                    <li><a href="conocenos.html#opiniones">Opiniones</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Contacto -->
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-map-pin"></i> Priv. 16 de Septiembre #4, Xaloztoc</p>
+                <p><i class="fas fa-phone"></i> 241-201-9480</p>
+                <p><i class="fas fa-clock"></i> Lun–Dom 6:00 AM – 9:00 PM</p>
+            </div>
+
+            <!-- Columna 4: Redes -->
+            <div class="footer-social">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Panaderia Dalia . Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- ==========================================
+     SCRIPTS
+     ========================================== -->
+<script src="js/galeria.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

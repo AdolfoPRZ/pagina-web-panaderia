@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productos · El Horno</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- HEADER (igual) -->
+<header class="header">
+    <div class="container header-grid">
+        <div class="logo">
+            <img src="images/logo.png" alt="El Horno" />
+            <span>Panaderia Dalia</span>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="conocenos.html">Conócenos</a></li>
+                <li><a href="conocenos.html#opiniones">Opiniones</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ==========================================
+     GALERÍA ESTÁTICA DE PRODUCTOS
+     ========================================== -->
+<section class="galeria-estatica">
+    <div class="container">
+        <h2 class="section-title">Nuestro pan</h2>
+        <p class="section-subtitle">Hecho con harina de primera calidad y recetas que pasan de generación en generación.</p>
+
+        <div class="productos-grid" id="productosGrid">
+            <!-- Inyectado con JavaScript -->
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER (igual) -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-marca">
+                <img src="images/logo.png" alt="El Horno" />
+                <p>Pan artesanal con tradición y amor, hecho con los mejores ingredientes.</p>
+            </div>
+            <div class="footer-enlaces">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="conocenos.html">Conócenos</a></li>
+                    <li><a href="conocenos.html#opiniones">Opiniones</a></li>
+                </ul>
+            </div>
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-map-pin"></i> Priv. 16 de Septiembre #4, Xaloztoc</p>
+                <p><i class="fas fa-phone"></i> 241-201-9480</p>
+                <p><i class="fas fa-clock"></i> Lun–Dom 6:00 AM – 9:00 PM</p>
+            </div>
+            <div class="footer-social">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Panaderia Dalia . Todos los derechos reservados</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
